@@ -664,12 +664,29 @@ an all-electron/core-capable candidate, not a production replacement. The finite
 basis replacement is sub-material, not evidence of basis convergence. Closer raw
 agreement with the composite BO increment is not a physical/nuclear error bound.
 
-**Stop this acquisition unit. One next bounded proposal:** a saved-only neutral-
-method/uncertainty decision using the authenticated contrasts and existing
-benchmark evidence, with no new calculation. Physical uncertainty and supported
+**Acquisition stopped; the saved-only method/uncertainty decision is below.**
+Physical uncertainty and supported
 both-V0-and-U domain extension remain unresolved. No retry, R=2.55 reopening,
 refit, curve adoption or protected-data access follows; all accepted roles and
 original failures remain unchanged. The terminal capsule is in the [catalogue](experiments.md).
+
+## Goal checkpoint — 25 November 2026: neutral route/uncertainty decision
+
+The [authenticated saved-only decision](https://data.qscat.org/co-neutral-core-route-decision-20261125/assessment.c7a5969955d8.md)
+retains the AE/core-capable candidate but rejects transferring its measured core
+response onto the delivered 5Z curve. Basis response, higher correlation,
+Hamiltonian/reference uncertainty and neutral-to-nuclear allocation remain open;
+no physical tier is certified. Independent printed-energy bookkeeping passes,
+with no new scientific calls or protected reads.
+
+**One next bounded proposal:** capped W5Z feasibility and narrowly whitelisted
+AE-only runner preparation, as specified in the external card; no quantum run.
+The later discriminating observable would be the AE QZ→5Z increment response at
+the same two geometries, reusing paid QZ totals. Installed basis/dimensions,
+memory/disk path and a fresh resource card must qualify first; no QZ resource
+forecast, automatic fallback/ladder, R=2.55 reopening or curve adoption. Stop this
+saved-review unit; implementation/runtime admission remains separate. Exact
+inputs/source/controls are in the [catalogue](experiments.md).
 
 ## Goal checkpoint — 20 November 2026: one-body and contraction ingredients
 

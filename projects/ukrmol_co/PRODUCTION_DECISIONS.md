@@ -240,6 +240,11 @@ assessment, not a curve replacement. Sub-material finite basis replacement and
 closer composite-BO agreement certify neither basis convergence nor physical
 accuracy. Acquisition stops; any next decision is saved-only, not a new compute
 release or R=2.55 reopening.
+The subsequent [saved-only route decision](https://data.qscat.org/co-neutral-core-route-decision-20261125/assessment.c7a5969955d8.md)
+rejects transferring the measured core contrast to the delivered curve and
+selects AE same-family basis response as the next conditional diagnostic.
+Only capped W5Z feasibility/AE-only preparation is proposed next; no quantum
+resources, basis ladder, physical-accuracy tier or curve adoption are released.
 Accepted endpoint prescriptions and delivered curves
 remain unchanged; no third geometry, successful-peer repeat or fit extension.
 The exact old two-CSF archive is freshly verified, but consumer/owner resolution
