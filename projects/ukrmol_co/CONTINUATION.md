@@ -10,6 +10,16 @@ External-author data and a separate doorway Hamiltonian are not prerequisites.
 The older reference-first/blanket fit-sweep stops are superseded at this local
 scope; no failed physical diagnostic is promoted to a pass.
 
+**Delivery checkup — 4 December 2026:** the
+[authenticated roadmap](https://data.qscat.org/co-deliverables-checkpoint-20261204/checkpoint.01eba0a28c40.md)
+separates existing local curves/Gaussian surface from the missing same-surface
+NRM ingredients and from physical domain/accuracy qualification. **One next
+bounded proposal:** a saved-only common-input export/adapter design, with an
+explicit finite-domain NRM discrete-state compatibility decision; no new solve
+or refit. The W5Z proposal remains a conditional neutral-accuracy subtask, not
+the whole delivery path or a renewed execution release. Source review adds no
+physical evidence; all accepted coefficients, failures and data exclusions stand.
+
 **Current local-fit decision:** the separately frozen
 [Gaussian interaction and validation](#goal-checkpoint--23-november-2026-midpoint-gradient-and-resolution)
 are complete at declared local fidelity, with the stricter lower-point position
@@ -41,14 +51,13 @@ The user supplied both primary PDFs, resolving the historical SI file blocker.
 The [saved common-domain comparison](#goal-checkpoint--25-november-2026-saved-neutral-common-domain-benchmark)
 now identifies a pre-existing neutral shape discrepancy; defer the proposed
 2.55 diagnostic while reassessing the neutral protocol and physical target.
-The subsequent [protocol decision](#goal-checkpoint--25-november-2026-matched-neutral-protocol-decision)
-selects a conditional same-basis core contrast at existing geometries, not a
-new geometry. No quantum diagnostic or curve replacement is released.
-The [separate runner is now synthetically qualified](#goal-checkpoint--25-november-2026-diagnostic-core-runner),
-with the accepted worker unchanged. The original installed-image reporter failure
-is retained; the explicitly approved [corrected preflight](#goal-checkpoint--25-november-2026-corrected-runtime-preflight)
-now passes runtime-only checks on Sadaharu. No electronic calculation or quantum
-release follows automatically.
+The subsequent [matched diagnostic](#goal-checkpoint--25-november-2026-matched-diagnostic-complete)
+is complete and retains an AE/core-capable candidate, not a replacement curve.
+The [saved-only route decision](#goal-checkpoint--25-november-2026-neutral-routeuncertainty-decision)
+rejects transferring its core contrast onto the delivered curve and proposes a
+conditional AE basis-response test. W5Z feasibility/AE-only preparation has not
+been completed here. Original runtime/physical failures are retained; no further
+quantum allocation or curve replacement follows automatically.
 
 **Endpoint decision: the scoped two-geometry pilot and later complete-state
 comparison are finished; acquisition is stopped.** Both complete self norms and
