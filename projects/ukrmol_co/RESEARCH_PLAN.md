@@ -13,16 +13,17 @@ validation. All calculations still require their bounded admissions.
 | 1. Frozen local curves | **Complete, scoped** | Reuse the accepted `V0`, incident `Er` and full `Gamma` over real R=1.9–2.5; preserve molecular zero and eight-development/two-consumed-validation roles. |
 | 2. Frozen local interaction | **Complete, scoped** | Reuse the separately qualified six-coefficient Gaussian `U`; retain its looser fidelity and stricter rejected position comparison. No refit. |
 | 3. Shared NRM/2D input adapter and export | **Complete, scoped** | `local_model.py` authenticates both inputs and their matching neutral coefficients, exposes one `V0/U/surface` convention, and exports labelled curves/surface/mass/units/provenance. Analytic/sparse/NRM-consumer and saved-input tests pass; [published package](https://data.qscat.org/co-shared-local-inputs-20261204/assessment.c2a5ca6a93a2.md). Native targets are not Gaussian predictions; this is not NRM-ingredient or physical qualification. |
-| 4. CO finite-domain NRM discrete state and ingredients | **In progress** | Explicit localized-state constructor, constant complement/projection and generated full-matrix/stock-NRM controls qualify in `local_nrm.py`; [authenticated qualification](https://data.qscat.org/co-local-nrm-state-20261204/assessment.ffbbdfea874a.md). A CO prototype choice, actual ingredient/coupling curves and numerical/sensitivity checks remain open. No asymptote is invented at R=2.5. |
+| 4. CO finite-domain NRM discrete state and ingredients | **In progress; prototype pilot delivered** | `local_nrm.py` supplies the explicit compact state and constant complement. The [CO-model pilot](https://data.qscat.org/co-local-nrm-pilot-20261204/assessment.283e1303b5bc.md) delivers prototype Vd, projected E_n/V_dn and one-energy Vdk+, with electronic-order/tracking and same-box projection checks. Nuclear, electronic-tail/angle and state sensitivity remain open; no physical doorway or asymptote at R=2.5 is inferred. |
 | 5. Matched finite-model comparison | **Open** | One declared NRM-versus-full-2D observable using identical Hamiltonian, mass, zero, domain and boundary conditions, with numerical uncertainty resolved. Reuse qualified reference data where the problem really matches. |
 | 6. Reproducible local comparison delivery | **Open** | Bundle inputs, evaluator, tables/figures, NRM ingredients and comparison with explicit finite-box/physical limitations. |
 | 7. Physical observable and accuracy allocation | **Open, separate track** | Specify VE/levels/DA scope and required domain/accuracy; diagnostic materiality is not a physical or nuclear error budget. |
 | 8. Physical neutral/domain qualification | **Open, separate track** | Resolve neutral protocol uncertainty and compatible both-`V0`-and-`U` support where needed beyond2.5, state/joins, and asymptotic/fragment conditions when required. W5Z feasibility is conditional, not the master queue. |
 | 9. Physically predictive comparison | **Open, separate track** | Domain/grid, electronic-model and independent physical validation for the selected observable; same-model agreement alone does not close this item. |
 
-**Immediate focus:** item4, the bounded finite-domain discrete-state/ingredient
-construction on the delivered shared model: prospectively specify the CO prototype
-and grid before actual ingredient/coupling calculations. See the
+**Immediate focus:** item4, sensitivity qualification of the delivered prototype
+ingredients before a matched finite-model observable. The initial pilot is complete
+and stopped, not an automatic release of further grids/states. Predeclare the
+nuclear, electronic-tail/angle and localization questions separately. See the
 [projection contract](../../docs/physics/co-local-nrm-projection.md).
 Do not automatically resume basis studies, reopen R=2.55,
 repeat accepted peers or expand a general exporter while these delivery inputs

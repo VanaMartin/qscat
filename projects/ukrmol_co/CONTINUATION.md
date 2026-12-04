@@ -23,12 +23,17 @@ No fit, electronic/native/nuclear solve or physical qualification was added.
 The [explicit finite-domain state/projection constructor now qualifies on
 generated controls](https://data.qscat.org/co-local-nrm-state-20261204/assessment.ffbbdfea874a.md),
 including a complete finite-matrix response differential and the stock NRM
-kernel in the constant-electronic case. No CO state or ingredient calculation
-was selected/run; this is partial item4 progress, not complete NRM delivery.
-**Next bounded deliverable:** prospectively specify the localized CO prototype,
-grid and ingredient/projection pilot controls on this same model, then admit
-that numerical pilot separately. No invented asymptote, untested general-kernel
-exactness claim or automatic scientific job.
+kernel in the constant-electronic case. The subsequently selected
+[compact-state CO pilot](https://data.qscat.org/co-local-nrm-pilot-20261204/assessment.283e1303b5bc.md)
+now delivers actual prototype Vd/projected ingredients and one-energy coupling
+samples, with electronic-order, strict tracking and same-box direct/projection
+checks. This is partial item4 progress, not complete NRM/scattering delivery.
+The bare trial Vd is not the native resonance curve or a physical doorway.
+**Next bounded deliverable:** design sensitivity qualification of this frozen
+prototype, separating nuclear resolution, electronic-tail/angle and a predeclared
+localization question, then select a matched finite-domain observable and budget.
+The initial pilot is complete and all workers ended; no further solve is released
+by its passing screens. No invented asymptote or general-kernel exactness claim.
 The W5Z proposal remains a conditional accuracy subtask, not the delivery queue.
 All accepted coefficients, original failures and data exclusions stand.
 

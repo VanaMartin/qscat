@@ -33,7 +33,7 @@ continuous resonance-to-bound-anion branch remain unqualified.
 | Neutral well and atomic references | `neutral.py`, `atomic_references.py`; [atomic protocol](../../docs/physics/co-atomic-energy-references.md) |
 | Saved local neutral/resonance evaluator | `local_representation.py`; [usage below](#using-the-local-representations), [conventions](../../docs/physics/co-effective-resonance-target.md#saved-local-evaluator-not-a-factory-model) |
 | Finite-domain Gaussian interaction shape | `local_gaussian_model.py`; [method and scope](../../docs/physics/co-local-gaussian-model.md), [candidate status/evidence](CONTINUATION.md#goal-checkpoint--23-november-2026-midpoint-gradient-and-resolution) |
-| Finite-domain NRM state/projection constructor | `local_nrm.py`; [coefficient, grid, projection and qualification contract](../../docs/physics/co-local-nrm-projection.md); generated controls only, no CO prototype/coupling curves yet |
+| Finite-domain NRM state/projection and prototype ingredients | `local_nrm.py`; [coefficient/grid/projection contract](../../docs/physics/co-local-nrm-projection.md); [provisional CO-model Vd/projected ingredients/one-energy coupling pilot](https://data.qscat.org/co-local-nrm-pilot-20261204/assessment.283e1303b5bc.md). Nuclear/tail/angle/state sensitivity and physical qualification remain open. |
 | Independent saved-only reconstruction | `verify_*.py`, per-study readers and public artifact manifests |
 
 Experimental modules stay in `projects/`: none of this promotes an electronically

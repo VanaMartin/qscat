@@ -34,9 +34,14 @@ the NRM/shared-2D input work. The
 are delivered with unchanged coefficients; this closes an input/assembly
 interface, not the NRM discrete-state/coupling or physical-accuracy gates.
 The [finite-domain supplied-state/projection constructor](https://data.qscat.org/co-local-nrm-state-20261204/assessment.ffbbdfea874a.md)
-subsequently passes generated algebra/integration controls. This does not select
-a CO prototype, qualify the general R-dependent state-sum kernel or release a
-CO ingredient/coupling calculation.
+subsequently passes generated algebra/integration controls. The separately selected
+[compact-state CO-model pilot](https://data.qscat.org/co-local-nrm-pilot-20261204/assessment.283e1303b5bc.md)
+then delivers provisional ingredients and coupling samples, passing its electronic-
+order/tracking and one-source same-box comparison screens. Retain the prototype
+for sensitivity qualification, not as a physical doorway or a completed scattering
+comparison. General R-dependent state-sum exactness, nuclear/tail/angle/state
+sensitivity and physical accuracy remain unqualified. The pilot owner ended;
+no automatic successor, state optimization or curve replacement follows.
 
 The [canonical local-scope conclusion](../../docs/physics/co-results-and-rejected-routes.md#local-representations-accepted-scope)
 records the completed two-sentinel design, unchanged coefficients and separate

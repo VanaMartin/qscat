@@ -98,8 +98,12 @@ The supplied-state label/provenance and coefficients must travel with any later
 experiment. Construction alone does not set `NRM ingredients ready` on the
 delivered model or select a CO discrete state.
 
-The next CO unit must prospectively choose/justify the localized input state
-and grid using permitted development information, then test ingredient/tracking
-and projection/kernel sensitivity under a bounded numerical owner. No actual CO
-ingredient solve, coupling curve, physical prediction, protected-data read,
-asymptotic extension or new quantum allocation is released by this module.
+Any CO pilot must prospectively choose/justify its localized input state and grid
+using permitted development information, then test ingredient/tracking and
+projection/kernel sensitivity under a bounded numerical owner. An electronic-order
+sequence alone does not qualify nuclear resolution, electronic extent/angle,
+state sensitivity or a scattering source/background. In particular, a trial
+expectation Vd need not be near V0+Er; small same-box response differences do not
+make it a physical doorway. No ingredient solve, coupling curve, physical
+prediction, protected-data read, asymptotic extension or new quantum allocation
+is released by this module.
