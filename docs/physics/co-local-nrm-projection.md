@@ -80,6 +80,17 @@ complement Schur operator and a tracked per-mode kernel must not be conflated.
 
 ## Qualification and next boundary
 
+`compact_radial_state(grid, beta_bohr_minus2, cutoff_bohr, label=...)`
+provides an explicitly parameterized ell=1 trial profile
+`u(r)=r² exp(-beta*r²) (1-r²/cutoff²)^3` for r<cutoff, zero otherwise.
+It converts function values to DVR coefficients before normalization.
+The profile is regular at the origin and C2 at its compact cutoff, which must
+precede electronic ECS. Neither beta nor cutoff is optimized by the constructor.
+An explicitly selected harmonic-core prototype may set beta=sqrt(lambda*alpha/2)
+at a declared development anchor: expanding the Gaussian core gives an oscillator
+frequency sqrt(2*lambda*alpha) at electronic mass1. This is a trial-state scale,
+not a bound-state energy, an asymptotic state or physical validation.
+
 Analytic projector identities, a complex-symmetric full-matrix response
 differential, and a generated constant-electronic NRM integration test qualify
 this construction. Small generated spectra are tests, not CO electronic data.

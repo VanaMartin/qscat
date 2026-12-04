@@ -234,3 +234,38 @@ def test_wrapper_promotes_tracking_warning_to_a_stop(state, monkeypatch):
     monkeypatch.setattr(local, "nrm_ingredients", warning)
     with pytest.raises(ConvergenceError):
         local.local_nrm_ingredients(grid, generated_constant_model(), dstate, [2.3, 2.2])
+
+
+def test_compact_packet_matches_weighted_analytic_profile():
+    grid = electronic_grid()
+    state = local.compact_radial_state(grid, 0.7, 1.8, label="generated compact profile")
+    r = grid.points.real
+    expected = np.zeros(grid.n)
+    mask = (r < 1.8) & (grid.points.imag == 0) & (grid.weights.imag == 0)
+    expected[mask] = (
+        r[mask] ** 2
+        * np.exp(-0.7 * r[mask] ** 2)
+        * (1 - r[mask] ** 2 / 1.8**2) ** 3
+        * np.sqrt(grid.weights[mask].real)
+    )
+    expected /= np.linalg.norm(expected)
+    np.testing.assert_allclose(state.phi_d(2.2), expected, rtol=1e-14, atol=1e-14)
+    assert np.all(state.phi_d(2.2)[~mask] == 0)
+
+
+@pytest.mark.parametrize(
+    "beta,cutoff",
+    [
+        (0, 1.8),
+        (-1, 1.8),
+        (True, 1.8),
+        (np.nan, 1.8),
+        (0.7, 2.0),
+        (0.7, 2.1),
+        (0.7, 0),
+        (0.7, 1e-10),
+    ],
+)
+def test_compact_packet_rejects_bad_scale_or_empty_support(beta, cutoff):
+    with pytest.raises(ValueError):
+        local.compact_radial_state(electronic_grid(), beta, cutoff, label="generated")

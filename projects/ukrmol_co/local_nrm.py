@@ -132,6 +132,38 @@ class LocalDiscreteState:
         )
 
 
+def compact_radial_state(
+    grid: FemDvrEcsGrid, beta_bohr_minus2: float, cutoff_bohr: float, *, label: str
+) -> LocalDiscreteState:
+    """Explicit ell=1 trial u(r)=r² exp(-beta*r²) (1-r²/cutoff²)^3, r<cutoff.
+
+    The compact cutoff is C2 and precedes electronic ECS. Parameters and label
+    are caller choices, not optimized or inferred from a pole or an asymptote.
+    """
+    _grid_fingerprint(grid)
+    for parameter in [beta_bohr_minus2, cutoff_bohr]:
+        value = np.asarray(parameter)
+        if value.ndim != 0 or value.dtype.kind not in "fiu" or not np.isfinite(value) or value <= 0:
+            raise ValueError("Positive finite real beta and cutoff required")
+    if cutoff_bohr >= grid.R0:
+        raise ValueError("Compact-state cutoff must precede the electronic ECS pivot")
+    r = grid.points.real
+    support = (r < cutoff_bohr) & (grid.points.imag == 0) & (grid.weights.imag == 0)
+    values = np.zeros(grid.n)
+    with np.errstate(over="raise", invalid="raise"):
+        try:
+            s = r[support]
+            values[support] = (
+                s**2
+                * np.exp(-beta_bohr_minus2 * s**2)
+                * (1 - (s / cutoff_bohr) ** 2) ** 3
+                * np.sqrt(grid.weights[support].real)
+            )
+        except FloatingPointError as error:
+            raise ValueError("Unsupported compact-state scale") from error
+    return LocalDiscreteState(grid, values, label=label)
+
+
 def local_nrm_ingredients(
     grid: FemDvrEcsGrid, model: LocalCoModel, state: LocalDiscreteState, R_values
 ) -> NrmIngredients:
