@@ -75,6 +75,43 @@ Once scored, those data are not unused prospective tests for a later retuned mod
 Channel/background information, off-shell coupling and nuclear/scattering
 validation remain separate requirements before physical predictions.
 
+## Shared finite-domain model adapter
+
+`projects.ukrmol_co.local_model.LocalCoModel` combines the unchanged
+`LocalRepresentation` with the separately qualified Gaussian coefficients. Direct
+construction supports synthetic tests, not scientific acceptance. The physical
+loader authenticates the pinned delivery capsule and qualified candidate JSON,
+requires their neutral coefficients to be identical and retains both provenance
+identities. No implicit download, fit, pole walk or NRM-state choice occurs.
+
+The adapter exposes `v0`, `v_int`, `surface`, `hamiltonian` and
+`interaction_diag`, with axis0 electronic r and axis1 nuclear R (C order).
+`surface = V0 + U + ell(ell+1)/(2r²)` includes the ell=1 centrifugal term once;
+`v_int` excludes both it and V0. Subtracting `v0` as the NRM electronic builder
+does must recover exactly `T_r + U + ell(ell+1)/(2r²)`. Nuclear reduced mass in
+electron-mass atomic units and its source/label are explicit caller inputs.
+
+Nuclear coordinates must remain in the closed real interval1.9–2.5. Unlike the
+original saved-curve API's dtype restriction, the adapter accepts complex
+**storage with exactly zero imaginary part**, because DVR tensors use that
+storage even on unrotated grids. Every nonzero imaginary nuclear coordinate,
+however small, is rejected before taking its real part. This is not a nuclear
+ECS extension. Tensor assembly also checks the actual nuclear element endpoints
+and angles, not just retained interior nodes. Electronic ECS coordinates remain
+supported; the full radial surface requires nonzero positive-real electronic r.
+
+Export labels the saved `Er`/full`Gamma` as **native targets**, not fresh poles of
+the Gaussian Hamiltonian. `V0+Er` is a mixed-method target, not NRM's discrete-state
+potential. The export includes coefficients, mass/units/zero, input hashes,
+curve and surface tables and explicit missing-NRM status; it cannot overwrite an
+existing destination or write experiment outputs into the checkout.
+
+This closes a common-input/assembly interface, not the NRM ingredient gap.
+The stock asymptotic/physical discrete-state constructors require bound-side
+seeding/continuation that this interval does not establish. A separately specified
+finite-domain `DiscreteState` may consume this adapter, but no arbitrary doorway,
+asymptote, coupling or physical comparison is supplied by the adapter.
+
 ## A real-R fit domain is not a nuclear boundary condition
 
 A fitted interval does not automatically define a boundary-insensitive nuclear

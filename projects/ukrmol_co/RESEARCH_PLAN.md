@@ -1,4 +1,30 @@
-# CO: two fitting-data goals
+# CO: potential inputs and NRM–2D comparison
+
+## Delivery checklist
+
+This is the single current delivery checklist, consolidating the local-data
+milestones below and the [4 December checkup](CONTINUATION.md). Historical
+work-package tables are evidence, not competing execution queues. Check items
+only against their completion condition; software progress is not new physical
+validation. All calculations still require their bounded admissions.
+
+| Item | Status | Completion condition / next work |
+|---|---|---|
+| 1. Frozen local curves | **Complete, scoped** | Reuse the accepted `V0`, incident `Er` and full `Gamma` over real R=1.9–2.5; preserve molecular zero and eight-development/two-consumed-validation roles. |
+| 2. Frozen local interaction | **Complete, scoped** | Reuse the separately qualified six-coefficient Gaussian `U`; retain its looser fidelity and stricter rejected position comparison. No refit. |
+| 3. Shared NRM/2D input adapter and export | **In progress** | Authenticate both saved inputs, require identical neutral coefficients, expose one `V0/U/surface` convention and real-domain guard; export labelled curves/surface plus mass/units/provenance. Test synthetic assembly and NRM electronic-Hamiltonian compatibility. Native target curves must not be relabelled as Gaussian predictions. |
+| 4. CO finite-domain NRM discrete state and ingredients | **Open** | Select/qualify a discrete-state prescription supported on the actual domain, then derive `V_d`, projected continuum ingredients and energy-dependent couplings from the shared surface. Do not invent an asymptote at R=2.5. |
+| 5. Matched finite-model comparison | **Open** | One declared NRM-versus-full-2D observable using identical Hamiltonian, mass, zero, domain and boundary conditions, with numerical uncertainty resolved. Reuse qualified reference data where the problem really matches. |
+| 6. Reproducible local comparison delivery | **Open** | Bundle inputs, evaluator, tables/figures, NRM ingredients and comparison with explicit finite-box/physical limitations. |
+| 7. Physical observable and accuracy allocation | **Open, separate track** | Specify VE/levels/DA scope and required domain/accuracy; diagnostic materiality is not a physical or nuclear error budget. |
+| 8. Physical neutral/domain qualification | **Open, separate track** | Resolve neutral protocol uncertainty and compatible both-`V0`-and-`U` support where needed beyond2.5, state/joins, and asymptotic/fragment conditions when required. W5Z feasibility is conditional, not the master queue. |
+| 9. Physically predictive comparison | **Open, separate track** | Domain/grid, electronic-model and independent physical validation for the selected observable; same-model agreement alone does not close this item. |
+
+**Immediate focus:** finish item3, then the bounded discrete-state/ingredient
+decision in item4. Do not automatically resume basis studies, reopen R=2.55,
+repeat accepted peers or expand a general exporter while these delivery inputs
+remain missing. Preserve all114 S holdouts and the reserved equilibrium outgoing
+pole. The original two-goal table below describes the completed input-data scope.
 
 ## Goal table
 

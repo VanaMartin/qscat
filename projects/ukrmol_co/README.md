@@ -95,6 +95,37 @@ CO_LOCAL_REPRESENTATION_CAPSULE="$WORK/delivery-capsule.tar.gz" \
   uv run python -m pytest projects/ukrmol_co/test_local_representation.py -q
 ```
 
+## Shared local NRM/2D inputs
+
+The [delivery checklist](RESEARCH_PLAN.md#delivery-checklist) is the consolidated
+roadmap. `local_model.py` combines the unchanged saved curves and separately
+qualified Gaussian into one finite-domain surface, with a matching NRM electronic
+Hamiltonian convention. It adds no NRM discrete state, coupling or physical
+validation. See the [adapter contract](../../docs/physics/co-local-gaussian-model.md#shared-finite-domain-model-adapter).
+
+Explicitly download the pinned qualified Gaussian JSON alongside the delivery
+capsule above (`local_model.CANDIDATE_URL`/`CANDIDATE_SHA256`). Then:
+
+```bash
+uv run python -m projects.ukrmol_co.local_model \
+  --delivery-capsule /external/delivery-capsule.tar.gz \
+  --gaussian-candidate /external/qualified-candidate.json \
+  --mu-au YOUR_REDUCED_MASS_IN_ELECTRON_MASSES \
+  --mass-label 'isotope and mass source used by this comparison' \
+  --output /external/new-common-input-package
+```
+
+The new directory contains `model.json`, `curves.csv`, `surface.csv` and a
+`files.json` checksum inventory. Defaults sample61 real nuclear radii1.9–2.5bohr
+and100 positive electronic radii0.1–10bohr; these sampling choices are **not a
+converged DVR grid**. `target_native_Er/full_Gamma` columns remain native targets,
+not fresh Gaussian poles or NRM's discrete-state potential. Mass is required,
+never guessed. No download, fit, eigensolve or nuclear solve occurs in the CLI.
+
+The synthetic adapter tests run offline. Set `CO_LOCAL_MODEL_DELIVERY` and
+`CO_LOCAL_MODEL_CANDIDATE` to explicit local files to enable the saved-input
+regression; it evaluates functions, not physical dynamics.
+
 ## Current scientific outcome
 
 - A separate finite-real-R Gaussian interaction now passes its frozen two-geometry
