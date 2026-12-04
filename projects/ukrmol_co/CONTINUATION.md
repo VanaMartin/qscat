@@ -20,9 +20,15 @@ with committed/pushed source, synthetic/saved-input verification and an
 authenticated curves/surface package. The single current checklist is
 [RESEARCH_PLAN.md](RESEARCH_PLAN.md#delivery-checklist); item3 is complete.
 No fit, electronic/native/nuclear solve or physical qualification was added.
-**Next bounded deliverable:** finite-domain NRM discrete-state/projection
-construction and generated controls on this same model, before actual coupling
-or comparison calculations. No invented asymptote or automatic scientific job.
+The [explicit finite-domain state/projection constructor now qualifies on
+generated controls](https://data.qscat.org/co-local-nrm-state-20261204/assessment.ffbbdfea874a.md),
+including a complete finite-matrix response differential and the stock NRM
+kernel in the constant-electronic case. No CO state or ingredient calculation
+was selected/run; this is partial item4 progress, not complete NRM delivery.
+**Next bounded deliverable:** prospectively specify the localized CO prototype,
+grid and ingredient/projection pilot controls on this same model, then admit
+that numerical pilot separately. No invented asymptote, untested general-kernel
+exactness claim or automatic scientific job.
 The W5Z proposal remains a conditional accuracy subtask, not the delivery queue.
 All accepted coefficients, original failures and data exclusions stand.
 

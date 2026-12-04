@@ -33,6 +33,10 @@ the NRM/shared-2D input work. The
 [shared local adapter and export](https://data.qscat.org/co-shared-local-inputs-20261204/assessment.c2a5ca6a93a2.md)
 are delivered with unchanged coefficients; this closes an input/assembly
 interface, not the NRM discrete-state/coupling or physical-accuracy gates.
+The [finite-domain supplied-state/projection constructor](https://data.qscat.org/co-local-nrm-state-20261204/assessment.ffbbdfea874a.md)
+subsequently passes generated algebra/integration controls. This does not select
+a CO prototype, qualify the general R-dependent state-sum kernel or release a
+CO ingredient/coupling calculation.
 
 The [canonical local-scope conclusion](../../docs/physics/co-results-and-rejected-routes.md#local-representations-accepted-scope)
 records the completed two-sentinel design, unchanged coefficients and separate
