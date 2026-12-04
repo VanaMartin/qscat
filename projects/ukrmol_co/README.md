@@ -126,6 +126,12 @@ The synthetic adapter tests run offline. Set `CO_LOCAL_MODEL_DELIVERY` and
 `CO_LOCAL_MODEL_CANDIDATE` to explicit local files to enable the saved-input
 regression; it evaluates functions, not physical dynamics.
 
+The [authenticated common-input package](https://data.qscat.org/co-shared-local-inputs-20261204/common-inputs.tar.fc79d27e6ffb.gz)
+contains the frozen original inputs, exported coefficients/tables and curve/surface
+figures. See its [qualification and conventions](https://data.qscat.org/co-shared-local-inputs-20261204/assessment.c2a5ca6a93a2.md);
+the complete evidence checksum is in the [catalogue](experiments.md). This is
+shared-input delivery, not a completed NRM comparison or physical potential.
+
 ## Current scientific outcome
 
 - A separate finite-real-R Gaussian interaction now passes its frozen two-geometry

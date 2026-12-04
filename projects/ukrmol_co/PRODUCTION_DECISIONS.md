@@ -28,6 +28,12 @@ of the proposed CAS11 curve. The nine accepted MR endpoints (two atoms/seven CO,
 including R3/R4) are separate from the CC well. Never splice protocols or replace
 the individual target ground energy with the ensemble average.
 
+The [consolidated delivery checklist](RESEARCH_PLAN.md#delivery-checklist) governs
+the NRM/shared-2D input work. The
+[shared local adapter and export](https://data.qscat.org/co-shared-local-inputs-20261204/assessment.c2a5ca6a93a2.md)
+are delivered with unchanged coefficients; this closes an input/assembly
+interface, not the NRM discrete-state/coupling or physical-accuracy gates.
+
 The [canonical local-scope conclusion](../../docs/physics/co-results-and-rejected-routes.md#local-representations-accepted-scope)
 records the completed two-sentinel design, unchanged coefficients and separate
 acceptance sidecar. The evaluator and approved documentation compression add no

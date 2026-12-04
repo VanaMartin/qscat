@@ -13,12 +13,18 @@ scope; no failed physical diagnostic is promoted to a pass.
 **Delivery checkup — 4 December 2026:** the
 [authenticated roadmap](https://data.qscat.org/co-deliverables-checkpoint-20261204/checkpoint.01eba0a28c40.md)
 separates existing local curves/Gaussian surface from the missing same-surface
-NRM ingredients and from physical domain/accuracy qualification. **One next
-bounded proposal:** a saved-only common-input export/adapter design, with an
-explicit finite-domain NRM discrete-state compatibility decision; no new solve
-or refit. The W5Z proposal remains a conditional neutral-accuracy subtask, not
-the whole delivery path or a renewed execution release. Source review adds no
-physical evidence; all accepted coefficients, failures and data exclusions stand.
+NRM ingredients and from physical domain/accuracy qualification. The user then
+selected checklist consolidation and implementation. The
+[shared local adapter/export is now delivered](https://data.qscat.org/co-shared-local-inputs-20261204/assessment.c2a5ca6a93a2.md),
+with committed/pushed source, synthetic/saved-input verification and an
+authenticated curves/surface package. The single current checklist is
+[RESEARCH_PLAN.md](RESEARCH_PLAN.md#delivery-checklist); item3 is complete.
+No fit, electronic/native/nuclear solve or physical qualification was added.
+**Next bounded deliverable:** finite-domain NRM discrete-state/projection
+construction and generated controls on this same model, before actual coupling
+or comparison calculations. No invented asymptote or automatic scientific job.
+The W5Z proposal remains a conditional accuracy subtask, not the delivery queue.
+All accepted coefficients, original failures and data exclusions stand.
 
 **Current local-fit decision:** the separately frozen
 [Gaussian interaction and validation](#goal-checkpoint--23-november-2026-midpoint-gradient-and-resolution)
